@@ -1,0 +1,23 @@
+onboarding = false
+[ui]
+agent_panel_sort = "priority"
+
+show_agent_labels_on_pane_borders = false
+[theme]
+name = "dracula"
+auto_switch = false
+
+[keys]
+next_workspace = "alt+n"
+previous_workspace = "alt+p"
+next_agent = "alt+shift+n"
+previous_agent = "alt+shift+p"
+
+[session]
+resume_agents_on_restore = false
+
+[[keys.command]]
+key = "prefix+K"
+type = "plugin_action"
+command = "herdr-bar.open"
+description = "command bar"

@@ -1,0 +1,7 @@
+# Runtime / machine-specific state — never commit.
+session.json
+*.log
+*.sock
+.plugins.lock
+plugins/
+.DS_Store
